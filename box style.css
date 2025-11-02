@@ -1,0 +1,5 @@
+table {border: 1px solid green;}
+th {border: 1px solid blue;}
+td {border: 1px dotted purple;}
+th {color: blue;}
+td {color: purple;}
